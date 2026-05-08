@@ -1,0 +1,44 @@
+
+==================================
+ STOCK MARKET ANALYSIS REPORT
+==================================
+
+Ticker Symbol:
+AAPL
+
+Analysis Period:
+2022-01-01 to 2025-01-01
+
+Highest Price:
+258.69
+
+Lowest Price:
+122.21
+
+Average Daily Return:
+0.06%
+
+Volatility:
+1.71%
+
+==================================
+INTERPRETATION
+==================================
+
+1. High Volatility:
+   Higher Risk
+
+2. Low Volatility:
+   Stable Stock
+
+3. SMA20 > SMA50:
+   Bullish Trend
+
+4. SMA20 < SMA50:
+   Bearish Trend
+
+==================================
+DISCLAIMER
+Educational Project Only
+Not Financial Advice
+==================================

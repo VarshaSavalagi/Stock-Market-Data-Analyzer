@@ -1,0 +1,44 @@
+
+==================================
+ STOCK MARKET ANALYSIS REPORT
+==================================
+
+Ticker Symbol:
+AAP
+
+Analysis Period:
+2022-01-01 to 2025-01-01
+
+Highest Price:
+219.7
+
+Lowest Price:
+34.44
+
+Average Daily Return:
+-0.16%
+
+Volatility:
+2.85%
+
+==================================
+INTERPRETATION
+==================================
+
+Higher Volatility:
+Higher Risk
+
+Lower Volatility:
+More Stable Stock
+
+SMA20 > SMA50:
+Bullish Trend
+
+SMA20 < SMA50:
+Bearish Trend
+
+==================================
+DISCLAIMER
+Educational Project Only
+Not Financial Advice
+==================================
